@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style>
+	
+	@font-face {
+    font-family: 'LeeSeoyun';
+    src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2202-2@1.0/LeeSeoyun.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+	}
+	
+	h1{
+		font-family: 'LeeSeoyun';
+		text-align : center;
+        text-shadow : 2px 2px 5px pink, 4px 4px 5px pink;
+        padding : 30px;
+	
+	}
+	div {
+		font-family: 'LeeSeoyun';
+		width : 400px;
+		height : 100%;
+		margin : center;
+		margin-left : auto;
+		margin-right : auto;
+		margin-bottom : 20px;
+		padding : 20px;
+		background-image : linear-gradient(to bottom, white , pink);
+	}
+
+</style>
+</head>
+<body>
+<h1>펜션 예약 서비스</h1>
+<hr>
+<div>
+<form method="post" action="/sedu/jspexam/reservation.jsp">
+<p>
+예약자명 : <input type="text" name="stname" required><br>
+</p>
+<p>
+예약암호 : <input type="password" name="pw" required><br>
+</p>
+<p>
+룸선택 :
+<input type="radio"  name="room" value="둘리">둘리
+<input type="radio"  name="room" value="희동">희동
+<input type="radio"  name="room" value="도우너">도우너
+<input type="radio"  name="room" value="또치">또치<br>
+</p>
+<p>
+추가요청사항 :
+<input type="checkbox"  name="add" value="바베큐">바베큐
+<input type="checkbox"  name="add" value="수영장">수영장
+<input type="checkbox"  name="add" value="낚시">낚시
+<input type="checkbox"  name="add" value="조식">조식<br>
+</p>
+<p>
+	<label>예약날짜 : <input type="date"  name="day"/>
+	</label>
+</p>
+<hr>
+<input type="submit" value="보내기">
+<input type="reset" value="다시작성하기">
+</form>
+</div>
+</body>
+</html>
